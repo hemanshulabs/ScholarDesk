@@ -1,0 +1,19 @@
+{
+  "name": "@scholardesk/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --ip 127.0.0.1 --port 8787",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --experimental-strip-types test/*.test.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.176.0"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "jose": "^6.3.1"
+  }
+}

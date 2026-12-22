@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.scholardesk.mobile",
+      "sha256_cert_fingerprints": [
+        "E1:42:7B:CE:B9:6C:E2:D9:8D:A4:3D:99:EC:F5:1B:DB:2C:46:1C:C2:1C:D2:56:46:F1:57:B6:91:E0:84:D1:E1"
+      ]
+    }
+  }
+]

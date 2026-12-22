@@ -1,0 +1,11 @@
+{
+  "name": "@scholardesk/database",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --env-file-if-exists=.env scripts/check.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  }
+}

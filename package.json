@@ -1,0 +1,26 @@
+{
+  "name": "scholardesk",
+  "private": true,
+  "engines": {
+    "node": "^22.12.0 || >=24.0.0"
+  },
+  "workspaces": [
+    "apps/admin",
+    "apps/api",
+    "packages/database"
+  ],
+  "scripts": {
+    "dev:api": "npm run build:admin && npm run dev --workspace @scholardesk/api",
+    "dev:admin": "npm run dev --workspace @scholardesk/admin",
+    "build:admin": "npm run build --workspace @scholardesk/admin",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test:foundation": "npm run test --workspace @scholardesk/api",
+    "db:check": "npm run check --workspace @scholardesk/database",
+    "storage:check": "node scripts/backblaze.mjs",
+    "deploy:check": "node scripts/deploy.mjs",
+    "deploy:api": "node scripts/deploy.mjs --publish"
+  },
+  "devDependencies": {
+    "@aws-sdk/client-s3": "^3.1194.0"
+  }
+}
